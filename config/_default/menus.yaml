@@ -1,0 +1,23 @@
+hide_download: true
+hide_download_original: null
+leftnav:
+- identifier: 79b8cac1-da1d-908e-d0be-9d02cce5597a
+  name: Syllabus
+  pageRef: /pages/syllabus
+  weight: 10
+- identifier: 1c51315d-0ba6-c53b-f0f1-b780fe8acb81
+  name: Calendar
+  pageRef: /pages/calendar
+  weight: 20
+- identifier: 33708929-aa8c-6c42-62c4-fe903863cc2d
+  name: Lecture Notes
+  pageRef: /pages/lecture-notes
+  weight: 30
+- identifier: 71dedb45-c16a-978b-fee8-2c0cdb4bb2e4
+  name: Projects
+  pageRef: /pages/projects
+  weight: 40
+- identifier: 562f2ae3-6500-aeae-edcf-1357fb35166b
+  name: Study Materials
+  pageRef: /pages/study-materials
+  weight: 50
